@@ -73,14 +73,14 @@ pyrit list_cores
 		
 pyrit benchmark
 
-Computed 118727.81 PMKs/s total.
-#1: 'CPU-Core (SSE2/AES)': 570.0 PMKs/s (RTT 2.9)
-#2: 'CPU-Core (SSE2/AES)': 563.3 PMKs/s (RTT 3.0)
-#3: 'CPU-Core (SSE2/AES)': 575.7 PMKs/s (RTT 3.0)
-#4: 'CPU-Core (SSE2/AES)': 578.7 PMKs/s (RTT 3.0)
-#5: 'CPU-Core (SSE2/AES)': 567.0 PMKs/s (RTT 3.0)
-#6: 'CPU-Core (SSE2/AES)': 535.9 PMKs/s (RTT 2.9)
-#7: 'CPU-Core (SSE2/AES)': 551.7 PMKs/s (RTT 2.9)
-#8: 'CPU-Core (SSE2/AES)': 560.9 PMKs/s (RTT 3.1)
-CUDA:
-#1: 'CUDA-Device #1 'GeForce GTX 1070'': 127866.4 PMKs/s (RTT 1.0)
+* Computed 118727.81 PMKs/s total.
+* #1: 'CPU-Core (SSE2/AES)': 570.0 PMKs/s (RTT 2.9)
+* #2: 'CPU-Core (SSE2/AES)': 563.3 PMKs/s (RTT 3.0)
+* #3: 'CPU-Core (SSE2/AES)': 575.7 PMKs/s (RTT 3.0)
+* #4: 'CPU-Core (SSE2/AES)': 578.7 PMKs/s (RTT 3.0)
+* #5: 'CPU-Core (SSE2/AES)': 567.0 PMKs/s (RTT 3.0)
+* #6: 'CPU-Core (SSE2/AES)': 535.9 PMKs/s (RTT 2.9)
+* #7: 'CPU-Core (SSE2/AES)': 551.7 PMKs/s (RTT 2.9)
+* #8: 'CPU-Core (SSE2/AES)': 560.9 PMKs/s (RTT 3.1)
+* CUDA:
+* #1: 'CUDA-Device #1 'GeForce GTX 1070'': 127866.4 PMKs/s (RTT 1.0)
